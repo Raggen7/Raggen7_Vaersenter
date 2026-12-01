@@ -2,7 +2,7 @@
 
 **[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Vaersenter/releases/latest)** · v3.24.1
 
-[![▶ Video](https://img.shields.io/badge/%E2%96%B6_Video-ff0000?style=for-the-badge)](https://raggen7.github.io/video/Raggen7_Vaersenter_manual.mp4)
+[![▶ Video](https://img.shields.io/badge/%E2%96%B6_Video-ff0000?style=for-the-badge)](https://raggen7.github.io/video/vaersenter.mp4)
 
 ![Raggen7 Værsenter, screenshot 1](bilder/rutenett.webp)
 
