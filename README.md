@@ -10,7 +10,7 @@
 
 Værvarsel, radar og stormvakt, med en smart widget på skrivebordet.
 
-Se været der du er, enkelt forklart eller med alle detaljene. Yr (MET Norway) er hovedkilden; i tillegg Kartverket, Open-Meteo (CC BY 4.0), RainViewer, EUMETSAT og Windy.
+Se været der du er, enkelt forklart eller med alle detaljene. 
 ## Dette kan programmet
 - Widget med været nå, rett på skrivebordet
 - Time for time og 10 dager fram
@@ -40,7 +40,7 @@ Feil eller spørsmål: raggen7@live.no
 
 Weather forecast, radar and storm watch, with a smart desktop widget.
 
-See the weather where you are, explained simply or with every detail. Yr (MET Norway) is the main source, plus Kartverket, Open-Meteo (CC BY 4.0), RainViewer, EUMETSAT and Windy.
+See the weather where you are, explained simply or with every detail.
 ## What it does
 - Widget with the current weather right on your desktop
 - Hour by hour and 10 days ahead
