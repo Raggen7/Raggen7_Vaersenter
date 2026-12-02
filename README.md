@@ -1,6 +1,6 @@
 # Raggen7 Værsenter
 
-**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Vaersenter/releases/latest)** · v3.24.1
+**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Vaersenter/releases/latest)** · v3.24.2
 
 [![▶ Video](https://img.shields.io/badge/%E2%96%B6_Video-ff0000?style=for-the-badge)](https://raggen7.github.io/video/vaersenter.mp4)
 
@@ -10,7 +10,7 @@
 
 Værvarsel, radar og stormvakt, med en smart widget på skrivebordet.
 
-Se været der du er, enkelt forklart eller med alle detaljene. 
+Se været der du er, enkelt forklart eller med alle detaljene. Yr (MET Norway) er hovedkilden; i tillegg Kartverket, Open-Meteo (CC BY 4.0), RainViewer, EUMETSAT og Windy.
 ## Dette kan programmet
 - Widget med været nå, rett på skrivebordet
 - Time for time og 10 dager fram
@@ -40,7 +40,7 @@ Feil eller spørsmål: raggen7@live.no
 
 Weather forecast, radar and storm watch, with a smart desktop widget.
 
-See the weather where you are, explained simply or with every detail.
+See the weather where you are, explained simply or with every detail. Yr (MET Norway) is the main source, plus Kartverket, Open-Meteo (CC BY 4.0), RainViewer, EUMETSAT and Windy.
 ## What it does
 - Widget with the current weather right on your desktop
 - Hour by hour and 10 days ahead
