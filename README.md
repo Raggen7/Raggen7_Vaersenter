@@ -1,4 +1,4 @@
-# Raggen7 Værsenter
+# Raggen7 Værsenter (Weather Center)
 
 **[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Vaersenter/releases/latest)** · v3.24.2
 
