@@ -4,6 +4,8 @@
 
 [![▶ Video](https://img.shields.io/badge/%E2%96%B6_Video-ff0000?style=for-the-badge)](https://raggen7.github.io/video/vaersenter.mp4)
 
+[![📖 Manual](https://img.shields.io/badge/%F0%9F%93%96_Manual-00c8ff?style=for-the-badge)](https://raggen7.github.io/vaersenter_manual.html)
+
 ![Raggen7 Værsenter, screenshot 1](bilder/rutenett.webp)
 
 🇳🇴 Norsk · 🇬🇧 [English below](#english)
