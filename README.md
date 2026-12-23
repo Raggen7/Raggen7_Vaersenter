@@ -1,6 +1,6 @@
 # Raggen7 Værsenter (Weather Center)
 
-**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Vaersenter/releases/latest)** · v3.25.0
+**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Vaersenter/releases/latest)** · v3.26.0
 
 [![▶ Video](https://img.shields.io/badge/%E2%96%B6_Video-ff0000?style=for-the-badge)](https://raggen7.github.io/video/vaersenter.mp4)
 
